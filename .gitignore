@@ -1,0 +1,77 @@
+# ===========================
+# IEE REPORTS (CONFIDENTIAL)
+# ===========================
+# IEE Report PDFs - DO NOT COMMIT
+*.pdf
+
+# ===========================
+# ENVIRONMENT & SECRETS
+# ===========================
+.env
+.env.local
+.env.*.local
+
+# ===========================
+# DOCUMENTS (Input Files - Confidential)
+# ===========================
+*.docx
+# Allow generated compliance reports (output samples)
+!Compliance_Report_*.docx
+!Matching_Report.docx
+
+# ===========================
+# VECTORSTORES (Derived Data)
+# ===========================
+*_vectorstore/
+*_vectorstore/
+
+# ===========================
+# EXTRACTED IMAGES (OCR)
+# ===========================
+*_images/
+*_images/
+
+# ===========================
+# PYTHON
+# ===========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# ===========================
+# VIRTUAL ENVIRONMENT
+# ===========================
+venv/
+env/
+.venv/
+.env/
+
+# ===========================
+# TEMP / LOCK FILES
+# ===========================
+~$*
+*.tmp
+*.bak
+*.swp
+Thumbs.db
+.DS_Store
+
+# ===========================
+# IDE
+# ===========================
+.vscode/
+.idea/
+*.code-workspace
+
+# ===========================
+# OS
+# ===========================
+.DS_Store
+Thumbs.db
+Desktop.ini

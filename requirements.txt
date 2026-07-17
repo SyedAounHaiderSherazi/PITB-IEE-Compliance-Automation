@@ -1,0 +1,14 @@
+langchain-core
+langchain-community
+langchain-huggingface
+langchain-groq
+langchain-classic
+faiss-cpu
+python-docx
+python-dotenv
+pytesseract
+pdf2image
+Pillow
+groq
+transformers
+sentence-transformers
